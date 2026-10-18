@@ -49,6 +49,15 @@ Windows 用户可以从 [Releases](../../releases/latest) 下载单文件版：
 ![效果图](https://img.baidu.re/i/2026/10/10r3ily.png
 )
 
+
+[证件照焕彩_v3.17.0](https://pan.quark.cn/s/07adb8a8f0eb)
+
+
+
+![效果图](https://img.baidu.re/i/2026/10/qj9oke.png
+)
+
+
 成品已包含 Python 运行库、Tk 运行库、AI 模型和软件图标，不需要额外安装 Python，也不需要旁边放置模型文件或资源文件。
 
 > 说明：由于单文件成品接近 100 MB，仓库通过 GitHub Release 分发 EXE，不把它提交到 Git 历史中。
